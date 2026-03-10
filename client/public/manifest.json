@@ -1,0 +1,21 @@
+{
+    "name": "SALES IQ 360",
+    "short_name": "SalesIQ",
+    "description": "Enterprise CRM Platform",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#f8f9fb",
+    "theme_color": "#2563EB",
+    "orientation": "any",
+    "icons": [
+        {
+            "src": "/vite.svg",
+            "sizes": "any",
+            "type": "image/svg+xml"
+        }
+    ],
+    "categories": [
+        "business",
+        "productivity"
+    ]
+}

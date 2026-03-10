@@ -1,0 +1,132 @@
+/* ─── SALES IQ 360 Global Styles ───────────────────────────────────────────────
+   Brand Colors: Blue #2563EB, Magenta #E6007E, Dark #1A1A2E
+   Breakpoints: Desktop ≥1200px | Tablet 768–1199px | Mobile ≤767px
+   ─────────────────────────────────────────────────────────────────────────── */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --siq-blue: #2563EB;
+  --siq-magenta: #E6007E;
+  --siq-dark: #1A1A2E;
+  --siq-bg: #f8f9fb;
+  --siq-radius: 12px;
+  --siq-transition: 0.2s ease;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--siq-bg);
+  color: var(--siq-dark);
+  min-height: 100vh;
+  overscroll-behavior: none;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* ─── Scrollbar ────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(37, 99, 235, 0.2);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(37, 99, 235, 0.4);
+}
+
+/* ─── Transitions ──────────────────────────────────────────────────────────── */
+a,
+button {
+  transition: all var(--siq-transition);
+}
+
+::selection {
+  background-color: rgba(37, 99, 235, 0.15);
+  color: #2563eb;
+}
+
+/* ─── Responsive Tables ───────────────────────────────────────────────────── */
+.siq-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ─── Mobile-First Responsive ──────────────────────────────────────────────── */
+@media (max-width: 767px) {
+
+  /* Touch-friendly targets */
+  button,
+  a,
+  .MuiListItemButton-root {
+    min-height: 44px;
+  }
+
+  /* Stack cards */
+  .MuiGrid-container {
+    gap: 8px;
+  }
+
+  /* Compact padding */
+  .MuiCardContent-root {
+    padding: 12px !important;
+  }
+
+  /* Full-width modals */
+  .MuiDialog-paper {
+    margin: 8px;
+    width: calc(100% - 16px) !important;
+    max-width: none !important;
+    max-height: calc(100vh - 16px) !important;
+  }
+
+  /* Hide scrollbar on mobile for cleaner look */
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+
+  /* Tablet adjustments */
+  .MuiCardContent-root {
+    padding: 16px !important;
+  }
+}
+
+/* ─── Print Styles ─────────────────────────────────────────────────────────── */
+@media print {
+
+  .MuiDrawer-root,
+  .MuiAppBar-root,
+  .MuiBottomNavigation-root {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+  }
+}
